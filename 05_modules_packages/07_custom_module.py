@@ -113,6 +113,5 @@ Covered:
 6. Create reusable functions
 7. Access module variables
 8. Use __name__ == "__main__"
-9. Import from a package
 10. Avoid module naming conflicts
 """
